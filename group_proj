@@ -1,7 +1,8 @@
-name = print("Please enter your name: ")
+name = (int) (print("Please enter your name: "))
 age = int(input("Please enter your age: "))
 
 if age < 18:
     print("Hi " + name + ", you are not old enough to vote.")
 else:
     print("Hi " + name + ", you are old enough to vote. See you at the polls!")
+
